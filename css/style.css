@@ -1,0 +1,127 @@
+
+
+*{
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.row{
+    overflow: hidden;
+}
+
+
+h1{
+    background: rgb(78, 157, 160);
+    transition: all 0.5s;
+    color: white;
+    animation-name: animetH1;
+    animation-iteration-count: inherit;
+    animation-duration: 2000ms;
+}
+
+@keyframes animetH1 {
+    0%{
+        transform: translatey(-100%);
+    }
+
+    100%{
+        transform: translatey(0);
+    }
+}
+
+
+h1:hover{
+    box-shadow: 0px 5px 4px rgba(5, 168, 173, 0.733) , 0px 5px 15px rgba(5, 168, 173, 0.733) , 0px 5px 20px rgba(5, 168, 173, 0.733) ;
+}
+
+.innar input
+{
+    border: none;
+    outline: none;
+}
+
+label{
+    cursor: pointer;
+    color: aqua;
+}
+
+.form{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.lead{
+    background-color: aqua;
+    animation-name: animet ;
+    animation-timing-function: initial;
+    animation-duration: 2500ms;
+    animation-iteration-count: inherit;
+}
+
+@keyframes animet {
+    0%{
+        width: 0;
+        height: 10px;    
+    }
+
+    100%{
+        width: 100%;
+        height: 10px;
+    }
+}
+
+
+form .btn{
+    background-color: rgba(10, 231, 231, 0.781);
+    transition: all 0.7s;
+}
+
+
+form .btn:hover{
+    background-color: transparent ;
+    border: 1px solid aqua ;
+    color: aqua;
+}
+
+
+table thead tr{
+    background-color: rgb(78, 157, 160);
+}
+
+.MessageNameError , .MessageAgeError , .MessageEmailError  {
+    display: none;
+    animation-name: animetMessage;
+    animation-duration: 2000ms;
+}
+
+@keyframes animetMessage {
+    0%{
+        transform: translateY(-50%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.alertMessage{
+    display: none;
+}
+
+
+.err{
+    
+    top: auto;
+    left: 50%;
+    transform: translate(-50%);
+    display: none;
+    /* left: 50%; */
+}
